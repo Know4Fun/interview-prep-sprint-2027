@@ -16,7 +16,7 @@
 - [DSA-ROADMAP.md](DSA-ROADMAP.md)：以 LeetCode Hot 100 为主线，用 LeetCode 与 NeetCode 题库补缺和检验迁移。
 - [AI-ROADMAP.md](AI-ROADMAP.md)：ML、DL、RL、LLM 的知识依赖、核心算法单元和手写要求。
 - [PROGRESS.md](PROGRESS.md)：题目、推导、代码、提示、平台 AC、本地验证与未完成门槛的实际记录。
-- [RANKED-LEARNING-TRIAL.md](RANKED-LEARNING-TRIAL.md)：通用算法和 AI 算法的快反馈排位试行规则。
+- [🗺️ 双线学习全览地图与排位试行](RANKED-LEARNING-TRIAL.md)：年度主线、Hot 100 的 W1–W12 Boss、AI 的 ML→DL→RL→LLM 路线，以及星、徽章、装备和试行状态。
 - [CONTEXT.md](CONTEXT.md)：独立实现、提示辅助、迁移通过等证据术语。
 - [.gitignore](.gitignore)：忽略本地缓存、虚拟环境和日志文件。
 
